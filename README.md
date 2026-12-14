@@ -16,7 +16,7 @@
   เว้นบรรทัดว่าง 1 บรรทัดระหว่างย่อหน้า ตาราง และรายการ
 -->
 
-# ITM231 Lab 01 — [นางสาว สายฝน คุณศิริ] ([รหัสนักศึกษา 6812622037])
+# ITM231 Lab 01 — [นางสาว สุทธิดา จรแจ่ม] ([รหัสนักศึกษา 6812622038])
 
 **กลุ่มเรียน:** [เช้า/บ่าย]  
 **ภาคเรียน:** 2/2569  
@@ -34,25 +34,24 @@
 
 ## ปัญหาที่ 1 ส่องคำร้องขอ
 
-**เว็บไซต์ที่ใช้:** [ชื่อเว็บไซต์] — <https://...>
+**เว็บไซต์ที่ใช้:** [ชื่อเว็บไซต์] — <https://toon-y.com/>
 
 ### 1.1 คำร้องขอที่บันทึกจาก DevTools (แท็บ Network)
 
 | ลำดับ | ชื่อไฟล์ | เมท็อด | รหัสสถานะ | ประเภท |
 |:-----:|----------|:------:|:---------:|--------|
-| 1     | https://www.youtube.com/?sttick=0      | get   | 200     | 	document   |
-| 2     | https://accounts.youtube.com/RotateCookiesPage?origin=https://www.youtube.com&yt_pid=1     | get    | 200       | document   |
-| 3     | https://tpc.googlesyndication.com/sodar/5k7CCto5.html   |get | 200       | document   |
+| 1     | https://sv2.manga-now.com/wp-content/uploads/automatic/villain-to-the-rescue/cover/0000-507ee73e0068c4b287f8.webp?w=256      | get   | 200     | 	webp  |
+| 2     | https://sv2.manga-now.com/wp-content/uploads/2025/11/the-rotten.webp?w=256   | get    | 200       | webp   |
+| 3     | https://sv2.manga-now.com/wp-content/uploads/2024/05/passion.webp?w=256  |get | 200       | webp   |
 
 <!-- ประเภท: HTML / CSS / รูป / JS · :---: คือจัดกึ่งกลาง ---: ชิดขวา :--- ชิดซ้าย -->
 
-![หน้าจอแท็บ Network](img/css.png)
+![หน้าจอแท็บ Network](itm231-lab01/img/css.png)
 
 ### 1.2 เปิด URL ที่ไม่มีอยู่จริง
 
-- URL ที่ลองเปิด: `
-https://rr2---sn-4g5ednz7.googlevideo.com/videoplayback?expire=6955981650&ei=D4IUPulYgPZZ_yV3c0n9gxK&ip=18.22.88.28&id=o-AFHG9A5oBLb0Hv7cwa4CgEGIwtfCLGFStZ3kHSjn9mroO&itag=18&source=youtube&requiressl=yes&mh=X6&mm=893%2C52379%2C73188&mn=JLBTi%2CJCmO5%2C1cjg6&ms=JLBTi%2CJCmO5%2C1cjg6&mv=o&mvi=1&pl=59&initcwndbps=6042742&siu=1&spc=JuOikABI-v16DZemtu1fPcDu6IKt-wqE6fPWYHrGDIdE&vprv=1&svpuc=1&mime=video%2Fmp4&ns=7TAHoTVY2WaOlhSoNx6U74e5&cnr=59&ratebypass=yes&dur=70672657&lmt=7111729790844350&mt=6955981650&fvip=3&c=WEB&txp=6042742&n=ftytWTfQFzJ8SZT_&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Csiu%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Ccnr%2Cratebypass%2Cdur%2Clmt&sig=3juoU3N-ZV9t0lIWpJ6P996XumlTtXru3Pas6rmCvlAIHRuPqSKw5DSEmXk6B5iLlbYUPD_WCBypEjuIcucrIiO7bJa2QBZ-Oa4pOigVCt-a&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=3juoU3N-ZV9t0lIWpJ6P996XumlTtXru3Pas6rmCvlAIHRuPqSKw5DSEmXk6B5iLlbYUPD_WCBypEjuIcucrIiO7bJa2QBZ-Oa4pOigVCt-a`
-- รหัสสถานะที่ได้: **403 Forbidden**
+- URL ที่ลองเปิด: https://toon-y.com/manga/beast-255alert/
+- รหัสสถานะที่ได้: **404 Not Found**
 - ความหมาย: เว็บบราวเชอร์มีปัญหาหรือไม่มีเว็บนี้อยู่จริง
 
 ### 1.3 ปุ่ม "ยืนยันคำสั่งซื้อ" ควรใช้เมท็อดใด
@@ -101,8 +100,6 @@ https://rr2---sn-4g5ednz7.googlevideo.com/videoplayback?expire=6955981650&ei=D4I
 
 ใช้ php ตรวจสอบราคา คำนวณเงิน ตรวจสต็อก และบันทึกคำสั่งซื้อลงฐานข้อมูล
 
----
-
 ## ปัญหาที่ 3 เซิร์ฟเวอร์ร้านไม่ทำงาน
 
 ### 3.1 ผลการเปิดบริการ
@@ -111,10 +108,10 @@ https://rr2---sn-4g5ednz7.googlevideo.com/videoplayback?expire=6955981650&ei=D4I
 
 | รายการ | ผลที่ได้ |
 |--------|---------|
-| รุ่น PHP (จาก info.php)         | ... |
-| pdo_mysql                        | เปิด / ไม่เปิด |
-| mbstring                         | เปิด / ไม่เปิด |
-| ลบ info.php แล้ว                 | ใช่ / ยัง |
+| รุ่น PHP (จาก info.php)         | PHP Version 8.2.12|
+| pdo_mysql                        | เปิด  |
+| mbstring                         | เปิด |
+| ลบ info.php แล้ว                 | ใช่ |
 
 ### 3.2 ปัญหาที่พบและวิธีแก้ (บันทึกให้พนักงานคนต่อไป)
 
