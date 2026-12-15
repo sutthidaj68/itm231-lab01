@@ -1,6 +1,10 @@
 <?php
-    $shopName = 'ITM Coffee Shop';
+    date_default_timezone_set("Asia/Bangkok");
+    $shopname =  'ITM coffee shop';
     $now = date('d/m/Y H:i');
+
+    $freatures = 'อเมริกาโน่';
+    $price = '60 บาท';
 ?>
 
 <!DOCTYPE html>
@@ -8,14 +12,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?php echo $shopName; ?></title>
+    <title>Shop</title>
 </head>
 <body>
-    <h1>
-        ITM Coffee Shop
+    <h1> 
+       เปิดดดกดด <?= $shopname ?>
     </h1>
-    <p>
-        Time now ... 14/12/2026 09:24
-    </p>
+    <p>Time Now ... <?= $now ?></p>
+    <p>สินค้าแนะนำ : <?= $freatures ?> ราคา <?= $price ?>
+</p>
 </body>
 </html>
